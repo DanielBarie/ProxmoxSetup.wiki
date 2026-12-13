@@ -1,0 +1,42 @@
+[Wiki home](Home) · [Repository](https://github.com/DanielBarie/ProxmoxSetup)
+
+### Start here
+
+- [Architecture and requirements](Architecture-and-Requirements)
+- [Proxmox host installation](Proxmox-Host)
+
+### Host infrastructure
+
+- [Networking and NAT](Networking)
+- [ZFS storage](ZFS-Storage)
+- [Proxmox two-factor authentication](Proxmox-2FA)
+
+### Student desktops and automation
+
+- [Debian 12 GNS3 desktop](Debian-12-GNS3)
+- [Xubuntu student labs](Xubuntu-Student-Labs)
+- [Terraform provisioning](Terraform)
+
+### Infrastructure services
+
+- [MikroTik CHR](MikroTik-CHR)
+- [LXC proxy](LXC-Proxy)
+- [Docker host and IPsec VPN](Docker-and-VPN)
+- [GitLab lab instructions](GitLab)
+- [DNS and dnsmasq](DNS-dnsmasq)
+- [SSH two-factor authentication](SSH-TOTP)
+
+### Troubleshooting
+
+- [Terraform troubleshooting](Terraform-Troubleshooting)
+- [GNS3 troubleshooting and appliances](GNS3-Troubleshooting)
+- [VM troubleshooting](VM-Troubleshooting)
+
+### Historical notes
+
+- [Legacy GNS3 appliance](Legacy-GNS3-VM)
+- [Legacy Ubuntu GNS3 desktop](Legacy-Ubuntu-GNS3)
+
+### Project planning
+
+- [Roadmap](Roadmap)
