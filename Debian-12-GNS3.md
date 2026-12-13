@@ -1,8 +1,9 @@
-# Debian 12 GNS3 desktop
+# Debian 13 GNS3 desktop
 
 The documented working desktop approach. The original notes also point to Ansible and Packer automation. Review SSH access and regenerate clone host keys.
+Previously used Debian 12.
 
-## Setting up Debian 12
+## Setting up Debian 13
 Downside: No simultaneous sessions local/RDP for same user. Must log out locally to access via RDP.
 There's some workarounds (https://c-nergy.be/blog/?p=16698). But we only need remote access anyway (serving VMs).
 I'm not quite sure why one should insist on using Debian. The setup just sucks (vs. Ubuntu). Really gotta love Debian for making this work.
