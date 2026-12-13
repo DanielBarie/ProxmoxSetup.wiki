@@ -1,6 +1,7 @@
 # LXC proxy
 
 Alpine-based proxy experiment.
+Not used in production (i.e. real lab sessions).
 
 # Setting Up Container Based (LXC) Proxy
 These are generic non-Proxmox:
