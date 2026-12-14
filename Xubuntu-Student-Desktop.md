@@ -1,4 +1,4 @@
-# Xubuntu student labs
+# Xubuntu student desktop
 
 Additional Xubuntu 24.04 student desktops and policy configuration.
 
