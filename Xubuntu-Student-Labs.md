@@ -2,7 +2,7 @@
 
 Additional Xubuntu 24.04 student desktops and policy configuration.
 
-This wasn't pursued any further. xfce works just fine.
+This wasn't pursued any further. xfce on Debian 13 works just fine.
 
 # Additional student lab environments
 ## Serving other VMs for Student Labs
