@@ -4,6 +4,8 @@
 
 Each student receives a separate VM for one lab. The student runs GNS3 and Docker without VM root or sudo. The platform deletes the VM after the lab. Rootless Docker reduces the Docker daemon's privileges inside the VM. Anyone with access to its socket controls that account's containers and can access its files. The VM and externally enforced network policy separate students. Keep instructor keys, registry credentials and grading data out of the image.
 
+This document references classroom orchestration which is not yet documented in the wiki.
+
 ## 1. Prepare the candidate
 
 **Image administrator**
