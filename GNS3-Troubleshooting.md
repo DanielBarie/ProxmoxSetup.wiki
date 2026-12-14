@@ -24,3 +24,6 @@ Get some real guests going
 
 ---
 [Wiki home](Home) · [Terraform troubleshooting](Terraform-Troubleshooting) · [VM troubleshooting](VM-Troubleshooting)
+
+
+- [GNS3 rootless Docker – appliance compatibility and acceptance tests](GNS3-Rootless-Docker)

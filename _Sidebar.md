@@ -40,3 +40,6 @@
 ### Project planning
 
 - [Roadmap](Roadmap)
+
+
+- [GNS3 rootless Docker – appliance compatibility and acceptance tests](GNS3-Rootless-Docker)

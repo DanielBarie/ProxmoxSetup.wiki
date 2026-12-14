@@ -46,3 +46,6 @@ Technical documentation for the virtual networking lab. Start with architecture 
 ## Scope
 
 These notes describe the original deployment, including PVE 7/8 and version-specific workarounds. They have not been retested against current releases. Check commands, access controls and credentials before use.
+
+
+- [GNS3 rootless Docker – appliance compatibility and acceptance tests](GNS3-Rootless-Docker)
