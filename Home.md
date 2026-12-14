@@ -16,15 +16,14 @@ Technical documentation for the virtual networking lab. Start with architecture 
 ### Student desktops and automation
 
 - [Debian 13 GNS3 desktop](Debian-13-GNS3)
-- [Xubuntu student desktop](Xubuntu-Student-Desktop)
 - [Terraform provisioning](Terraform)
+- [GNS3 rootless Docker – appliance compatibility and acceptance tests](GNS3-Rootless-Docker)
 
 ### Infrastructure services
 
 - [MikroTik CHR](MikroTik-CHR)
 - [LXC proxy](LXC-Proxy)
 - [Docker host and IPsec VPN](Docker-and-VPN)
-- [GitLab lab instructions](GitLab)
 - [DNS and dnsmasq](DNS-dnsmasq)
 - [SSH two-factor authentication](SSH-TOTP)
 
@@ -38,6 +37,8 @@ Technical documentation for the virtual networking lab. Start with architecture 
 
 - [Legacy GNS3 appliance](Legacy-GNS3-VM)
 - [Legacy Ubuntu GNS3 desktop](Legacy-Ubuntu-GNS3)
+- [GitLab lab instructions](GitLab)
+- [Xubuntu student desktop](Xubuntu-Student-Desktop)
 
 ### Project planning
 
@@ -48,4 +49,5 @@ Technical documentation for the virtual networking lab. Start with architecture 
 These notes describe the original deployment, including PVE 7/8 and version-specific workarounds. They have not been retested against current releases. Check commands, access controls and credentials before use.
 
 
-- [GNS3 rootless Docker – appliance compatibility and acceptance tests](GNS3-Rootless-Docker)
+## Heads-Up
+AI was used to restructure the previous unstructured write-up into this wiki.
