@@ -15,7 +15,7 @@ Technical documentation for the virtual networking lab. Start with architecture 
 
 ### Student desktops and automation
 
-- [Debian 12 GNS3 desktop](Debian-12-GNS3)
+- [Debian 12 GNS3 desktop](Debian-13-GNS3)
 - [Xubuntu student labs](Xubuntu-Student-Labs)
 - [Terraform provisioning](Terraform)
 
