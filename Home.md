@@ -18,6 +18,7 @@ Technical documentation for the virtual networking lab. Start with architecture 
 - [Debian 13 GNS3 desktop](Debian-13-GNS3)
 - [Terraform provisioning](Terraform)
 - [GNS3 rootless Docker – appliance compatibility and acceptance tests](GNS3-Rootless-Docker)
+- [GNS3 Build‐System](GNS3-Build‐System)
 
 ### Infrastructure services
 
